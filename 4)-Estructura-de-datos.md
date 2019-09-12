@@ -1,1 +1,1 @@
-### Para este proyecto se utiliza una lista doblemente enlazada para crear el circuito lógico, sus respectivas conexiones y calculo de los datos.
+#### Para este proyecto se utiliza una lista doblemente enlazada para crear el circuito lógico, sus respectivas conexiones y calculo de los datos.Esta lista fue creada en base a un ejemplo proporcionado por el profesor y fue modificada y adaptada a las necesidades del proyecto
