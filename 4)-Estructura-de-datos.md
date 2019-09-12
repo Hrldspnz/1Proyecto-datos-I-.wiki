@@ -1,0 +1,1 @@
+### Para este proyecto se utiliza una lista doblemente enlazada para crear el circuito lógico, sus respectivas conexiones y calculo de los datos.
