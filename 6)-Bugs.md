@@ -14,5 +14,5 @@
 
 7. Error al intentar setear mas de una conexión a una compuerta NOT, se soluciona con un if que solo permita una conexión, ademas se impide conectar una salida a la entrada de una señal ya que esta no posee entradas
 
-
+8. Error al calcular el dato final del circuito, solucionado por medio de una funcion recursiva
  
