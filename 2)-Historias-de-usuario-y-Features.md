@@ -14,7 +14,7 @@
 1, 3, 8
 
 # Análisis y construcción de circuitos
-2, 4, 5
+2, 4, 5, 9
 
 # Base de datos de circuitos
 6, 7
